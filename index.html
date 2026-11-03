@@ -26,11 +26,11 @@
     "url": "https://justusnuwagaba.github.io/",
     "image": "https://justusnuwagaba.github.io/icon.png",
     "description": "Free all-in-one document app: document, ID card and book scanner with text recognition, PDF editor (sign, fill forms, annotate, merge, compress, lock, redact, convert), Word, Excel and PowerPoint editor, and handwritten notebooks. Works offline, no account needed.",
-    "operatingSystem": "Android",
+    "operatingSystem": "Android, iOS",
     "applicationCategory": "BusinessApplication",
     "applicationSubCategory": "Productivity",
     "installUrl": "https://play.google.com/store/apps/details?id=com.wordcare.app",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.wordcare.app",
+    "downloadUrl": ["https://play.google.com/store/apps/details?id=com.wordcare.app", "https://apps.apple.com/app/wordcare/id6819033597"],
     "inLanguage": ["en","sw","lg","fr","es","de","it","pt","pl","ro","uk","ru","tr","vi","hi","zh","ja","ko","ar","ur"],
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "featureList": [
@@ -53,7 +53,9 @@
       "https://www.instagram.com/wordcare26/",
       "https://www.tiktok.com/@wordcareapp",
       "https://x.com/wordcareapp",
-      "https://www.saashub.com/wordcare"
+      "https://www.saashub.com/wordcare",
+      "https://apps.apple.com/app/wordcare/id6819033597",
+      "https://play.google.com/store/apps/details?id=com.wordcare.app"
     ]
   }
   </script>
@@ -77,7 +79,7 @@
       { "@type": "Question", "name": "Can I edit Word, Excel and PowerPoint files?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes. WordCare opens and edits .docx, .xlsx and .pptx files, with formulas that calculate in spreadsheets and full-screen presenting for slides." } },
       { "@type": "Question", "name": "Is there an iPhone version?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The iPhone version is coming soon to the App Store. The Android version is available on Google Play now." } }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. WordCare is on the App Store for iPhone (iOS 15.5 or later) and on Google Play for Android." } }
     ]
   }
   </script>
@@ -126,8 +128,7 @@
     .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 999px;
       background: var(--accent); color: #1B1300; text-decoration: none; font-weight: 700; }
     .btn:hover { filter: brightness(1.05); }
-    .soon { display: inline-flex; align-items: center; padding: 13px 22px; border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.3); color: var(--hero-muted); }
+    .btn.alt { background: #fff; color: #0B1F4D; }
     .hero { overflow: hidden; }
     .stage { display: flex; justify-content: center; align-items: flex-start; gap: 28px;
       perspective: 1400px; padding: 12px 0 8px; }
@@ -193,7 +194,7 @@
 
     .final { text-align: center; padding: 64px 0 24px; }
     .final .cta { justify-content: center; }
-    .final .soon { color: var(--muted); border-color: var(--border); }
+    .final .btn.alt { border: 1px solid var(--border); }
 
     footer { margin-top: 40px; border-top: 1px solid var(--border); padding: 24px 0 40px;
       color: var(--muted); font-size: 0.92rem; }
@@ -227,7 +228,7 @@
         </ul>
         <div class="cta">
           <a class="btn" href="https://play.google.com/store/apps/details?id=com.wordcare.app">Get it on Google Play</a>
-          <span class="soon">iPhone: coming soon</span>
+          <a class="btn alt" href="https://apps.apple.com/app/wordcare/id6819033597">Download on the App Store</a>
         </div>
       </div>
       <div class="stage" aria-label="WordCare in action">
@@ -363,7 +364,7 @@
           <details><summary>Can I edit Word, Excel and PowerPoint files?</summary>
             <p>Yes. WordCare opens and edits .docx, .xlsx and .pptx files, with formulas that calculate in spreadsheets and full-screen presenting for slides.</p></details>
           <details><summary>Is there an iPhone version?</summary>
-            <p>The iPhone version is coming soon to the App Store. The Android version is available on Google Play now.</p></details>
+            <p>Yes. WordCare is on the <a href="https://apps.apple.com/app/wordcare/id6819033597">App Store</a> for iPhone (iOS 15.5 or later) and on <a href="https://play.google.com/store/apps/details?id=com.wordcare.app">Google Play</a> for Android.</p></details>
         </div>
         <p class="langs"><b>Languages:</b> English, Kiswahili, Luganda, Français, Español, Deutsch, Italiano, Português, Polski, Română, Українська, Русский, Türkçe, Tiếng Việt, हिन्दी, 中文, 日本語, 한국어, العربية, اردو.</p>
       </div>
@@ -373,7 +374,7 @@
       <h2>Get WordCare</h2>
       <div class="cta">
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.wordcare.app">Get it on Google Play</a>
-        <span class="soon">iPhone: coming soon</span>
+        <a class="btn alt" href="https://apps.apple.com/app/wordcare/id6819033597">Download on the App Store</a>
       </div>
     </div>
   </main>

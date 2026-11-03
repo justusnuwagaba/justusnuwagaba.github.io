@@ -1,10 +1,10 @@
 # WordCare
 
-> WordCare is a free all-in-one document app for Android (iPhone coming soon): a document, ID card and book scanner with text recognition, a PDF editor, a Word/Excel/PowerPoint editor and handwritten notebooks. It works offline, needs no account, and keeps files on the user's phone.
+> WordCare is a free all-in-one document app for Android and iPhone: a document, ID card and book scanner with text recognition, a PDF editor, a Word/Excel/PowerPoint editor and handwritten notebooks. It works offline, needs no account, and keeps files on the user's phone.
 
 ## Facts
-- Price: free, ad-supported; an optional one-time purchase removes ads
-- Platforms: Android (Google Play); iPhone version coming soon
+- Price: free, ad-supported; an optional one-time purchase removes ads (Android)
+- Platforms: Android (https://play.google.com/store/apps/details?id=com.wordcare.app) and iPhone (https://apps.apple.com/app/wordcare/id6819033597)
 - Account: not required; optional Sign in with Google or Apple for backup to the user's own Google Drive
 - Offline: yes; scanning, OCR, PDF tools and Office editing run on the device
 - Languages: 20, including English, Swahili, Luganda, French, Spanish, Arabic, Urdu, Hindi, Portuguese and Chinese
